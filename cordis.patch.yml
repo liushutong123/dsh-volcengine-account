@@ -1,0 +1,6 @@
+- insert:
+    - id: volcengine-account
+      name: dsh-volcengine-account
+      config:
+        region: cn-north-1
+        dataPath: ''

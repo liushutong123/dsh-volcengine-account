@@ -1,0 +1,54 @@
+{
+  "name": "dsh-volcengine-account",
+  "version": "0.1.0",
+  "private": false,
+  "type": "module",
+  "description": "火山引擎账户管理：套餐额度、余额、账单用量与方舟模型清单",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "volcengine",
+    "ark",
+    "deepseek-harness"
+  ],
+  "author": "liushutong123",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/liushutong123/dsh-volcengine-account.git"
+  },
+  "homepage": "https://github.com/liushutong123/dsh-volcengine-account#readme",
+  "bugs": {
+    "url": "https://github.com/liushutong123/dsh-volcengine-account/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "assets",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation"
+      ]
+    }
+  }
+}

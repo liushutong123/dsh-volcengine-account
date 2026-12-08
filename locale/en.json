@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Volcengine account",
+    "description": "Volcengine plan quotas, balance, and billing across the sidebar, the composer, and a full panel. The quota card shows the 5h / weekly / monthly windows, the usage view splits spend by product and by day, and the models view lists Ark models with pricing. Uses a local arkcli when present, otherwise AK/SK against the OpenAPI.",
+    "detail": "docs/DETAIL.md"
+  }
+}
